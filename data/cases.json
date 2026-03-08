@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "xreal-air-2-ultra",
+    "title": "这是AR眼镜的未来吗？ XREAL Air 2 Ultra上手体验",
+    "videoUrl": "https://www.bilibili.com/video/BV1Eb42177dg",
+    "thumbnailUrl": "https://i0.hdslb.com/bfs/archive/956cf9a849e5754fe4a72f9887c60d92b58a4ab7.jpg",
+    "platform": "bilibili",
+    "platformLabel": "哔哩哔哩",
+    "category": "AR眼镜/科技产品"
+  },
+  {
+    "slug": "legends-never-die",
+    "title": "燃！Legends Never Die！这是我玩音游能看到的画面吗？",
+    "videoUrl": "https://www.bilibili.com/video/BV1mt4y1j7tR",
+    "thumbnailUrl": "https://i0.hdslb.com/bfs/archive/f67a521f5bc5b418495671948872c57d384815b4.jpg",
+    "platform": "bilibili",
+    "platformLabel": "哔哩哔哩",
+    "category": "混合现实/虚拟制片"
+  },
+  {
+    "slug": "aqara-homekit",
+    "title": "想接入全屋 HomeKit？Aqara 两款智能门锁怎么选，看完不纠结",
+    "videoUrl": "https://www.bilibili.com/video/BV1P5mEBkEPJ",
+    "thumbnailUrl": "https://i0.hdslb.com/bfs/archive/b7193047b7bfdc89ea8e7fedc827fb8bea09ee9e.jpg",
+    "platform": "bilibili",
+    "platformLabel": "哔哩哔哩",
+    "category": "智能家居/科技产品"
+  }
+]
